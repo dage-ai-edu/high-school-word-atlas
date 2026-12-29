@@ -1,6 +1,6 @@
 /* Keep word-list chunks in sync with the index; scope each edition's cache. */
 const PREFIX = "word-atlas:" + new URL(self.registration.scope).pathname + ":";
-const VERSION = PREFIX + "v3-illustrations-20261216";
+const VERSION = PREFIX + "v4-illustrations-310";
 const SHELL = `${VERSION}-shell`;
 const MEDIA = `${VERSION}-media`;
 

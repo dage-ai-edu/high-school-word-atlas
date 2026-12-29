@@ -26,6 +26,7 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
   const isShell = req.mode === "navigate" || url.pathname.endsWith("/index.json") || /\/atlas\/entries\/\d+\.json$/.test(url.pathname);
+  const isSupplementImage = /\/atlas\/(img|thumb)\/high-[^/]+\.svg$/.test(url.pathname);
   if (isShell) {
     event.respondWith(
       fetch(req)
@@ -42,7 +43,7 @@ self.addEventListener("fetch", (event) => {
     return;
   }
   event.respondWith(
-    caches.open(/\/atlas\/(img|thumb|audio)\//.test(url.pathname) ? MEDIA : SHELL).then(async (cache) => await cache.match(req) || await caches.match(req)).then(
+    caches.open(/\/atlas\/(img|thumb|audio)\//.test(url.pathname) ? MEDIA : SHELL).then(async (cache) => await cache.match(req) || (!isSupplementImage && await caches.match(req))).then(
       (hit) =>
         hit ||
         fetch(req).then((res) => {

@@ -80,3 +80,13 @@ test("existing exact-URL cached entries remain available offline after upgrade",
   sw.data.set("atlas-v1-shell", new Map([[scope + "atlas/entries/0.json", new Response('[{"id":"offline-word"}]')]]));
   assert.equal(await (await sw.request("atlas/entries/0.json")).text(), '[{"id":"offline-word"}]');
 });
+
+
+test("updated supplement images bypass legacy shared image caches", async () => {
+  const sw = worker(async () => new Response("new-watercolor"));
+  for (const folder of ["img", "thumb"]) {
+    const path = `atlas/${folder}/high-aboard.svg`;
+    sw.data.set("atlas-v1-media", new Map([[scope + path, new Response("old-text-card")]]));
+    assert.equal(await (await sw.request(path)).text(), "new-watercolor");
+  }
+});

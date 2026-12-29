@@ -1,0 +1,2441 @@
+[
+  {
+    "number": 281,
+    "id": "high-montreal",
+    "word": "Montreal",
+    "meaning": "蒙特利尔(加拿大城市)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 282,
+    "id": "high-moscow",
+    "word": "Moscow",
+    "meaning": "莫斯科(俄罗斯首都)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 283,
+    "id": "high-mozart",
+    "word": "Mozart",
+    "meaning": "莫扎特",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 284,
+    "id": "high-mythology",
+    "word": "mythology",
+    "meaning": "神话；虚幻的想法",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 285,
+    "id": "high-nachos",
+    "word": "nachos",
+    "meaning": "墨西哥玉米片",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 286,
+    "id": "high-nanobot",
+    "word": "nanobot",
+    "meaning": "纳米机器人",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 287,
+    "id": "high-narration",
+    "word": "narration",
+    "meaning": "叙述；讲述；解说",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 288,
+    "id": "high-nasa",
+    "word": "NASA",
+    "meaning": "abbr.(美)国家航空航天局",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 289,
+    "id": "high-navigator",
+    "word": "navigator",
+    "meaning": "领航员；（飞机、船舶等上的）航行者",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 290,
+    "id": "high-needle",
+    "word": "needle",
+    "meaning": "针；缝衣针；注射针；指针；静脉注射针",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 291,
+    "id": "high-nevada",
+    "word": "Nevada",
+    "meaning": "内华达州(美国)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 292,
+    "id": "high-nonverbal",
+    "word": "nonverbal",
+    "meaning": "不涉及言语的；非言语的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 293,
+    "id": "high-norman",
+    "word": "Norman",
+    "meaning": "adj.诺曼式的;诺曼人的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 294,
+    "id": "high-norway",
+    "word": "Norway",
+    "meaning": "挪威(北欧国家)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 295,
+    "id": "high-nutritional",
+    "word": "nutritional",
+    "meaning": "营养（物）的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 296,
+    "id": "high-nutritious",
+    "word": "nutritious",
+    "meaning": "有营养的；营养丰富的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 297,
+    "id": "high-oliver",
+    "word": "Oliver",
+    "meaning": "奥利弗",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 298,
+    "id": "high-ontario",
+    "word": "Ontario",
+    "meaning": "安大略省(加拿大)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 299,
+    "id": "high-opponent",
+    "word": "opponent",
+    "meaning": "反对者；对手；竞争者",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 300,
+    "id": "high-orient",
+    "word": "orient",
+    "meaning": "使适应；使面对；确定方向",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 301,
+    "id": "high-origin",
+    "word": "origin",
+    "meaning": "起源；起因；出身",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 302,
+    "id": "high-outer",
+    "word": "outer",
+    "meaning": "外表的；外边的；外围的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 303,
+    "id": "high-outgoing",
+    "word": "outgoing",
+    "meaning": "爱交际的；外向的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 304,
+    "id": "high-output",
+    "word": "output",
+    "meaning": "n.产量;输出vt.输出",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 305,
+    "id": "high-overcome",
+    "word": "overcome",
+    "meaning": "vt.克服;解决;战胜",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 306,
+    "id": "high-overstatement",
+    "word": "overstatement",
+    "meaning": "夸大；夸张",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 307,
+    "id": "high-pack",
+    "word": "pack",
+    "meaning": "收拾（行李）；包装；商品的）纸包；纸袋；大包",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 308,
+    "id": "high-paramedic",
+    "word": "paramedic",
+    "meaning": "急救医生；护理人员",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 309,
+    "id": "high-participate",
+    "word": "participate",
+    "meaning": "参加；参与（；参加；参与",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 310,
+    "id": "high-passive",
+    "word": "passive",
+    "meaning": "被动的；顺从的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 311,
+    "id": "high-patience",
+    "word": "patience",
+    "meaning": "耐心；忍耐力；毅力",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 312,
+    "id": "high-peculiarity",
+    "word": "peculiarity",
+    "meaning": "个性；特点；怪异的性质",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 313,
+    "id": "high-penicillin",
+    "word": "penicillin",
+    "meaning": "青霉素；盘尼西林",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 314,
+    "id": "high-peppercorn",
+    "word": "peppercorn",
+    "meaning": "胡椒粒",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 315,
+    "id": "high-perceive",
+    "word": "perceive",
+    "meaning": "察觉；看待；理解",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 316,
+    "id": "high-perseverance",
+    "word": "perseverance",
+    "meaning": "毅力；韧性；不屈不挠的精神",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 317,
+    "id": "high-persevere",
+    "word": "persevere",
+    "meaning": "坚持；孜孜以求",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 318,
+    "id": "high-personification",
+    "word": "personification",
+    "meaning": "拟人；人格化；化身",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 319,
+    "id": "high-peru",
+    "word": "Peru",
+    "meaning": "秘鲁(国家名)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 320,
+    "id": "high-phenomenon",
+    "word": "phenomenon",
+    "meaning": "教材词汇",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 321,
+    "id": "high-photoelectric",
+    "word": "photoelectric",
+    "meaning": "光电的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 322,
+    "id": "high-photographer",
+    "word": "photographer",
+    "meaning": "摄影师；拍照者",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 323,
+    "id": "high-physiology",
+    "word": "physiology",
+    "meaning": "生理学；生理机能",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 324,
+    "id": "high-picasso",
+    "word": "Picasso",
+    "meaning": "毕加索(西班牙)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 325,
+    "id": "high-pollinate",
+    "word": "pollinate",
+    "meaning": "授粉；传粉",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 326,
+    "id": "high-pose",
+    "word": "pose",
+    "meaning": "故作姿态；（为画像、拍照等摆的）姿势；摆好姿势版；造成（威胁、问题等",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 327,
+    "id": "high-possession",
+    "word": "possession",
+    "meaning": "个人财产；拥有；控制",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 328,
+    "id": "high-potential",
+    "word": "potential",
+    "meaning": "可能的；潜在的；潜力；可能性(；编；潜在地；可能地",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 329,
+    "id": "high-potentially",
+    "word": "potentially",
+    "meaning": "ad.潜在地;可能地",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 330,
+    "id": "high-pouch",
+    "word": "pouch",
+    "meaning": "n.育儿袋;小袋子;荷包",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 331,
+    "id": "high-precise",
+    "word": "precise",
+    "meaning": "准确的；精确的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 332,
+    "id": "high-presume",
+    "word": "presume",
+    "meaning": "假设；假定",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 333,
+    "id": "high-princeton",
+    "word": "Princeton",
+    "meaning": "普林斯顿(美国城市)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 334,
+    "id": "high-prohibition",
+    "word": "prohibition",
+    "meaning": "禁止；阻止；禁令",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 335,
+    "id": "high-pudding",
+    "word": "pudding",
+    "meaning": "布丁；（餐末的）甜食",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 336,
+    "id": "high-pursue",
+    "word": "pursue",
+    "meaning": "追求；致力于",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 337,
+    "id": "high-quit",
+    "word": "quit",
+    "meaning": "停止：戒掉；离开（工作职位、学校等",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 338,
+    "id": "high-racial",
+    "word": "racial",
+    "meaning": "种族的；人种的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 339,
+    "id": "high-raphael",
+    "word": "Raphael",
+    "meaning": "拉斐尔(意)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 340,
+    "id": "high-reaction",
+    "word": "reaction",
+    "meaning": "n.反应;回血",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 341,
+    "id": "high-realism",
+    "word": "realism",
+    "meaning": "n.逼真;现实主义;务实作风",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 342,
+    "id": "high-realist",
+    "word": "realist",
+    "meaning": "现实主义艺术家（或作家等）；现实主义者",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 343,
+    "id": "high-reflect",
+    "word": "reflect",
+    "meaning": "显示：反映；反射",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 344,
+    "id": "high-reid",
+    "word": "Reid",
+    "meaning": "里德",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 345,
+    "id": "high-reindeer",
+    "word": "reindeer",
+    "meaning": "驯鹿",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 346,
+    "id": "high-relativity",
+    "word": "relativity",
+    "meaning": "相对论；相对性",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 347,
+    "id": "high-relic",
+    "word": "relic",
+    "meaning": "遗物；遗迹",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 348,
+    "id": "high-religious",
+    "word": "religious",
+    "meaning": "宗教的；笃信宗教的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 349,
+    "id": "high-rembrandt",
+    "word": "Rembrandt",
+    "meaning": "伦勃朗(荷兰)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 350,
+    "id": "high-renoir",
+    "word": "Renoir",
+    "meaning": "雷诺阿(法国印象派画家)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 351,
+    "id": "high-resistance",
+    "word": "resistance",
+    "meaning": "抵制；反对；抗拒",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 352,
+    "id": "high-resolution",
+    "word": "resolution",
+    "meaning": "决议；解决；坚定",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 353,
+    "id": "high-respectively",
+    "word": "respectively",
+    "meaning": "分别；各自；依次为版",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 354,
+    "id": "high-reveal",
+    "word": "reveal",
+    "meaning": "揭示；显示；露出",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 355,
+    "id": "high-revolve",
+    "word": "revolve",
+    "meaning": "旋转；环绕；转动",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 356,
+    "id": "high-rhetorical",
+    "word": "rhetorical",
+    "meaning": "修辞的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 357,
+    "id": "high-rhyme",
+    "word": "rhyme",
+    "meaning": "押韵词；押韵的短诗；使）押韵",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 358,
+    "id": "high-rhythm",
+    "word": "rhythm",
+    "meaning": "节奏；韵律；规律(；罗伯特·布朗宁（英国诗人",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 359,
+    "id": "high-rigid",
+    "word": "rigid",
+    "meaning": "死板的；固执的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 360,
+    "id": "high-rio",
+    "word": "Rio",
+    "meaning": "里约热内卢(巴西城市)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 361,
+    "id": "high-robe",
+    "word": "robe",
+    "meaning": "袍服；礼袍",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 362,
+    "id": "high-roderick",
+    "word": "Roderick",
+    "meaning": "罗德里克",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 363,
+    "id": "high-roman",
+    "word": "Roman",
+    "meaning": "adj.&n.古罗马(人)(的)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 364,
+    "id": "high-rumour",
+    "word": "rumour",
+    "meaning": "谣言；传闻",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 365,
+    "id": "high-saleswoman",
+    "word": "saleswoman",
+    "meaning": "女售货员；女推销员",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 366,
+    "id": "high-samba",
+    "word": "samba",
+    "meaning": "桑巴舞；桑巴舞曲",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 367,
+    "id": "high-sami",
+    "word": "Sami",
+    "meaning": "萨米人(纳维亚北部的拉普人)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 368,
+    "id": "high-sars",
+    "word": "SARS",
+    "meaning": "abbr.严重急性呼吸综合征",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 369,
+    "id": "high-saying",
+    "word": "saying",
+    "meaning": "谚语；格言；警句",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 370,
+    "id": "high-scenario",
+    "word": "scenario",
+    "meaning": "n.设想;方案;预测",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 371,
+    "id": "high-sculptor",
+    "word": "sculptor",
+    "meaning": "雕刻家；雕塑家",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 372,
+    "id": "high-seize",
+    "word": "seize",
+    "meaning": "抓住；夺取；控制",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 373,
+    "id": "high-sensor",
+    "word": "sensor",
+    "meaning": "传感器；敏感元件(；出发；启程；（怀着目标）开始工作",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 374,
+    "id": "high-sensory",
+    "word": "sensory",
+    "meaning": "感觉的；感官的；安装好（沒备或机器",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 375,
+    "id": "high-seoul",
+    "word": "Seoul",
+    "meaning": "首尔(韩国首都)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 376,
+    "id": "high-settle",
+    "word": "settle",
+    "meaning": "vt.&vi.定居;结束(争论)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 377,
+    "id": "high-shakespeare",
+    "word": "Shakespeare",
+    "meaning": "莎士比亚(英)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 378,
+    "id": "high-siberian",
+    "word": "Siberian",
+    "meaning": "a.&n.西伯利亚(人)(的)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 379,
+    "id": "high-simile",
+    "word": "simile",
+    "meaning": "n.明喻",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 380,
+    "id": "high-slump",
+    "word": "slump",
+    "meaning": "vi.垂头弯腰地走(或坐等)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 381,
+    "id": "high-somehow",
+    "word": "somehow",
+    "meaning": "以某种方式（或方法）；不知怎么地",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 382,
+    "id": "high-sorghum",
+    "word": "sorghum",
+    "meaning": "高粱；高粱米",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 383,
+    "id": "high-spacewalk",
+    "word": "spacewalk",
+    "meaning": "太空行走；太空行走的时间",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 384,
+    "id": "high-sputnik",
+    "word": "Sputnik",
+    "meaning": "旅伴一号(苏联人造卫星)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 385,
+    "id": "high-stair",
+    "word": "stair",
+    "meaning": "楼梯；梯级",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 386,
+    "id": "high-strengthen",
+    "word": "strengthen",
+    "meaning": "加强；增强；巩固",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 387,
+    "id": "high-stretch",
+    "word": "stretch",
+    "meaning": "延伸；延续；伸展；舒展",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 388,
+    "id": "high-stringed",
+    "word": "stringed",
+    "meaning": "有弦的；弦乐器",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 389,
+    "id": "high-stuck",
+    "word": "stuck",
+    "meaning": "卡住；陷（入）；因（于",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 390,
+    "id": "high-stun",
+    "word": "stun",
+    "meaning": "使震惊；使昏迷",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 391,
+    "id": "high-submersible",
+    "word": "submersible",
+    "meaning": "潜水器；可潜船",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 392,
+    "id": "high-subsequent",
+    "word": "subsequent",
+    "meaning": "随后的；后来的；之后的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 393,
+    "id": "high-substantial",
+    "word": "substantial",
+    "meaning": "大量的；价值巨大的；重大的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 394,
+    "id": "high-sugary",
+    "word": "sugary",
+    "meaning": "含糖的；甜的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 395,
+    "id": "high-sulphuric",
+    "word": "sulphuric",
+    "meaning": "硫黄池",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 396,
+    "id": "high-surrounding",
+    "word": "surrounding",
+    "meaning": "周围的；附近的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 397,
+    "id": "high-suspend",
+    "word": "suspend",
+    "meaning": "悬；挂；暂停；暂缓",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 398,
+    "id": "high-sustain",
+    "word": "sustain",
+    "meaning": "维持；遭受；承受住",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 399,
+    "id": "high-svalbard",
+    "word": "Svalbard",
+    "meaning": "斯瓦尔巴群岛(挪威)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 400,
+    "id": "high-syllable",
+    "word": "syllable",
+    "meaning": "音节",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 401,
+    "id": "high-sympathy",
+    "word": "sympathy",
+    "meaning": "同情；赞同",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 402,
+    "id": "high-tagore",
+    "word": "Tagore",
+    "meaning": "泰戈尔(印度)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 403,
+    "id": "high-tanzania",
+    "word": "Tanzania",
+    "meaning": "坦桑尼亚(国家名)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 404,
+    "id": "high-taylor",
+    "word": "Taylor",
+    "meaning": "泰勒",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 405,
+    "id": "high-teapot",
+    "word": "teapot",
+    "meaning": "茶壶",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 406,
+    "id": "high-techno",
+    "word": "techno",
+    "meaning": "泰克诺音乐（一种节奏快、（；通常无歌声相伴的音乐",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 407,
+    "id": "high-teenage",
+    "word": "teenage",
+    "meaning": "十几岁的（指；至；岁）；青少年的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 408,
+    "id": "high-tendency",
+    "word": "tendency",
+    "meaning": "趋势；倾向",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 409,
+    "id": "high-thailand",
+    "word": "Thailand",
+    "meaning": "泰国(国家名)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 410,
+    "id": "high-theft",
+    "word": "theft",
+    "meaning": "n.偷(窃);盗窃罪",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 411,
+    "id": "high-thinking",
+    "word": "thinking",
+    "meaning": "思想；思维；见解",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 412,
+    "id": "high-thorough",
+    "word": "thorough",
+    "meaning": "统；深入的；彻底的；细致的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 413,
+    "id": "high-tibet",
+    "word": "Tibet",
+    "meaning": "n.西藏",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 414,
+    "id": "high-tibetan",
+    "word": "Tibetan",
+    "meaning": "adj.&n.西藏人/语(的)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 415,
+    "id": "high-tightly",
+    "word": "tightly",
+    "meaning": "紧紧地；牢固地；紧密地",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 416,
+    "id": "high-todd",
+    "word": "Todd",
+    "meaning": "托德",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 417,
+    "id": "high-tone",
+    "word": "tone",
+    "meaning": "语气；腔调；口吻",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 418,
+    "id": "high-toronto",
+    "word": "Toronto",
+    "meaning": "多伦多(加拿大城市)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 419,
+    "id": "high-toxin",
+    "word": "toxIn",
+    "meaning": "毒素（尤指细菌产生的致病物质",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 420,
+    "id": "high-transform",
+    "word": "transform",
+    "meaning": "使改观；使改变形态；改变；转变",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 421,
+    "id": "high-trial",
+    "word": "trial",
+    "meaning": "审讯；审判；试验；试用",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 422,
+    "id": "high-troll",
+    "word": "troll",
+    "meaning": "发挑衅帖子的人；恶意挑衅的帖子（；参加；选拔（或试演）；向；求助",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 423,
+    "id": "high-tropical",
+    "word": "tropical",
+    "meaning": "热带的；来自热带的(；拒绝（某人",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 424,
+    "id": "high-tsunami",
+    "word": "tsunami",
+    "meaning": "海啸",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 425,
+    "id": "high-two-dimensional",
+    "word": "two-dimensional",
+    "meaning": "二维的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 426,
+    "id": "high-underwater",
+    "word": "underwater",
+    "meaning": "在水下；水下的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 427,
+    "id": "high-unearth",
+    "word": "unearth",
+    "meaning": "挖掘；发掘",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 428,
+    "id": "high-unesco",
+    "word": "UNESCO",
+    "meaning": "abbr.联合国教科文组织",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 429,
+    "id": "high-unicef",
+    "word": "UNICEF",
+    "meaning": "abbr.联合国儿童基金会",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 430,
+    "id": "high-vancouver",
+    "word": "Vancouver",
+    "meaning": "温哥华(加拿大城市)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 431,
+    "id": "high-venue",
+    "word": "venue",
+    "meaning": "n.活动场地(音乐厅/会场等)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 432,
+    "id": "high-vietnam",
+    "word": "Vietnam",
+    "meaning": "越南(国家名)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 433,
+    "id": "high-vigour",
+    "word": "vigour",
+    "meaning": "n.精力;力量;活动",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 434,
+    "id": "high-viking",
+    "word": "Viking",
+    "meaning": "n.维京人;北欧海盗",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 435,
+    "id": "high-violence",
+    "word": "violence",
+    "meaning": "n.暴力;暴行",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 436,
+    "id": "high-voyage",
+    "word": "voyage",
+    "meaning": "n.&vi.航海;航行",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 437,
+    "id": "high-wales",
+    "word": "Wales",
+    "meaning": "威尔士(英国)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 438,
+    "id": "high-waterway",
+    "word": "waterway",
+    "meaning": "水道；航道",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 439,
+    "id": "high-whereas",
+    "word": "whereas",
+    "meaning": "然而；但是；尽管",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 440,
+    "id": "high-wi-fi",
+    "word": "Wi-Fi",
+    "meaning": "n.无线保真(数据传输系统)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 441,
+    "id": "high-widespread",
+    "word": "widespread",
+    "meaning": "分布广的；普遍的；广泛的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 442,
+    "id": "high-winnipeg",
+    "word": "Winnipeg",
+    "meaning": "温尼伯(加拿大城市)",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 443,
+    "id": "high-wiring",
+    "word": "wiring",
+    "meaning": "电线线路；线路系统",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 444,
+    "id": "high-witness",
+    "word": "witness",
+    "meaning": "当场看到；目击；见证；目击者；证人",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 445,
+    "id": "high-wormwood",
+    "word": "wormwood",
+    "meaning": "蒿；洋艾",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 446,
+    "id": "high-worthwhile",
+    "word": "worthwhile",
+    "meaning": "值得做的；值得花时间的",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 447,
+    "id": "high-wrestle",
+    "word": "wrestle",
+    "meaning": "摔跤；奋力对付",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 448,
+    "id": "high-wrestler",
+    "word": "wrestler",
+    "meaning": "摔跤运动员",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 449,
+    "id": "high-wrestling",
+    "word": "wrestling",
+    "meaning": "棒跤运动",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 450,
+    "id": "high-wrinkle",
+    "word": "wrinkle",
+    "meaning": "使脸上）起皱纹；皱起；皱纹",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 451,
+    "id": "high-ym",
+    "word": "ym",
+    "meaning": "健身房；体育馆",
+    "category": "带英语文字卡",
+    "reason": "SVG 原文包含首字母、英文词条、中文释义和 HIGH SCHOOL WORD ATLAS；主体为通用装饰模板。",
+    "direction": "依据中文词义设计一个具体情境，以人物动作、物体关系或前后对比表达；不出现单词、字母、中文、水印。"
+  },
+  {
+    "number": 452,
+    "id": "primary-at",
+    "word": "at",
+    "meaning": "prep. 在；向；以",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 453,
+    "id": "primary-be",
+    "word": "be",
+    "meaning": "v. 是；成为；存在",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 454,
+    "id": "primary-check",
+    "word": "check",
+    "meaning": "v. 检查；核对",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 455,
+    "id": "primary-cheetah",
+    "word": "cheetah",
+    "meaning": "n. 猎豹",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 456,
+    "id": "primary-chopstick",
+    "word": "chopstick",
+    "meaning": "n. 筷子（通常用复数）",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 457,
+    "id": "primary-chore",
+    "word": "chore",
+    "meaning": "n. 家务；日常琐事",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 458,
+    "id": "primary-dad",
+    "word": "dad",
+    "meaning": "n. 爸爸",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 459,
+    "id": "primary-dumpling",
+    "word": "dumpling",
+    "meaning": "n. 饺子；团子",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 460,
+    "id": "primary-eight",
+    "word": "eight",
+    "meaning": "num. 八",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 461,
+    "id": "primary-eleven",
+    "word": "eleven",
+    "meaning": "num. 十一",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 462,
+    "id": "primary-fifteen",
+    "word": "fifteen",
+    "meaning": "num. 十五",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 463,
+    "id": "primary-fifth",
+    "word": "fifth",
+    "meaning": "num. 第五",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 464,
+    "id": "primary-five",
+    "word": "five",
+    "meaning": "num. 五",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 465,
+    "id": "primary-fourteen",
+    "word": "fourteen",
+    "meaning": "num. 十四",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 466,
+    "id": "primary-gala",
+    "word": "gala",
+    "meaning": "n. 庆典；晚会",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 467,
+    "id": "primary-gingerbread",
+    "word": "gingerbread",
+    "meaning": "n. 姜饼",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 468,
+    "id": "primary-go",
+    "word": "go",
+    "meaning": "v. 去；走",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 469,
+    "id": "primary-grandma",
+    "word": "grandma",
+    "meaning": "n. 奶奶；外婆",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 470,
+    "id": "primary-grandpa",
+    "word": "grandpa",
+    "meaning": "n. 爷爷；外公",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 471,
+    "id": "primary-hamburger",
+    "word": "hamburger",
+    "meaning": "n. 汉堡包",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 472,
+    "id": "primary-hard-working",
+    "word": "hard-working",
+    "meaning": "adj. 勤奋的；努力工作的",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 473,
+    "id": "primary-have",
+    "word": "have",
+    "meaning": "v. 有；吃；进行",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 474,
+    "id": "primary-he",
+    "word": "he",
+    "meaning": "pron. 他",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 475,
+    "id": "primary-hers",
+    "word": "hers",
+    "meaning": "pron. 她的；她的东西",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 476,
+    "id": "primary-herself",
+    "word": "herself",
+    "meaning": "pron. 她自己",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 477,
+    "id": "primary-his",
+    "word": "his",
+    "meaning": "det.; pron. 他的；他的东西",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 478,
+    "id": "primary-ice-skate",
+    "word": "ice-skate",
+    "meaning": "v. 滑冰",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 479,
+    "id": "primary-its",
+    "word": "its",
+    "meaning": "det. 它的",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 480,
+    "id": "primary-kilogram",
+    "word": "kilogram",
+    "meaning": "n. 千克；公斤",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 481,
+    "id": "primary-kitten",
+    "word": "kitten",
+    "meaning": "n. 小猫",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 482,
+    "id": "primary-labour",
+    "word": "labour",
+    "meaning": "n. 劳动",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 483,
+    "id": "primary-leaf",
+    "word": "leaf",
+    "meaning": "n. 叶子",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 484,
+    "id": "primary-lotus",
+    "word": "lotus",
+    "meaning": "n. 荷花；莲花",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 485,
+    "id": "primary-marathon",
+    "word": "marathon",
+    "meaning": "n. 马拉松赛跑",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 486,
+    "id": "primary-mars",
+    "word": "Mars",
+    "meaning": "n. 火星",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 487,
+    "id": "primary-may",
+    "word": "May",
+    "meaning": "n. 五月",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 488,
+    "id": "primary-me",
+    "word": "me",
+    "meaning": "pron. 我（宾格）",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 489,
+    "id": "primary-meter",
+    "word": "meter",
+    "meaning": "n. 米；公尺",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 490,
+    "id": "primary-mine",
+    "word": "mine",
+    "meaning": "pron. 我的；我的东西",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 491,
+    "id": "primary-mr",
+    "word": "Mr",
+    "meaning": "title 先生",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 492,
+    "id": "primary-mrs",
+    "word": "Mrs",
+    "meaning": "title 夫人；太太",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 493,
+    "id": "primary-ms",
+    "word": "Ms",
+    "meaning": "title 女士",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 494,
+    "id": "primary-mule",
+    "word": "mule",
+    "meaning": "n. 骡子",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 495,
+    "id": "primary-mum",
+    "word": "mum",
+    "meaning": "n. 妈妈",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 496,
+    "id": "primary-nineteen",
+    "word": "nineteen",
+    "meaning": "num. 十九",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 497,
+    "id": "primary-noodle",
+    "word": "noodle",
+    "meaning": "n. 面条",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 498,
+    "id": "primary-ours",
+    "word": "ours",
+    "meaning": "pron. 我们的；我们的东西",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 499,
+    "id": "primary-paris",
+    "word": "Paris",
+    "meaning": "n. 巴黎",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 500,
+    "id": "primary-part",
+    "word": "part",
+    "meaning": "n. 部分；角色",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 501,
+    "id": "primary-pe",
+    "word": "PE",
+    "meaning": "abbr. 体育（课）",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 502,
+    "id": "primary-reuse",
+    "word": "reuse",
+    "meaning": "v. 再次使用；重复利用",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 503,
+    "id": "primary-rover",
+    "word": "rover",
+    "meaning": "n. 探测车；漫游者",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 504,
+    "id": "primary-rsvp",
+    "word": "RSVP",
+    "meaning": "abbr. 请回复（请确认是否参加）",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 505,
+    "id": "primary-sad",
+    "word": "sad",
+    "meaning": "adj. 难过的；悲伤的",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 506,
+    "id": "primary-schoolbag",
+    "word": "schoolbag",
+    "meaning": "n. 书包",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 507,
+    "id": "primary-seven",
+    "word": "seven",
+    "meaning": "num. 七",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 508,
+    "id": "primary-she",
+    "word": "she",
+    "meaning": "pron. 她",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 509,
+    "id": "primary-six",
+    "word": "six",
+    "meaning": "num. 六",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 510,
+    "id": "primary-snowman",
+    "word": "snowman",
+    "meaning": "n. 雪人",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 511,
+    "id": "primary-song",
+    "word": "song",
+    "meaning": "n. 歌曲",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 512,
+    "id": "primary-sushi",
+    "word": "sushi",
+    "meaning": "n. 寿司",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 513,
+    "id": "primary-sydney",
+    "word": "Sydney",
+    "meaning": "n. 悉尼",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 514,
+    "id": "primary-taikonaut",
+    "word": "taikonaut",
+    "meaning": "n. 中国航天员",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 515,
+    "id": "primary-ten",
+    "word": "ten",
+    "meaning": "num. 十",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 516,
+    "id": "primary-their",
+    "word": "their",
+    "meaning": "det. 他们的；她们的；它们的",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 517,
+    "id": "primary-them",
+    "word": "them",
+    "meaning": "pron. 他们；她们；它们（宾格）",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 518,
+    "id": "primary-then",
+    "word": "then",
+    "meaning": "adv. 然后；那时",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 519,
+    "id": "primary-thirteen",
+    "word": "thirteen",
+    "meaning": "num. 十三",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 520,
+    "id": "primary-thirtieth",
+    "word": "thirtieth",
+    "meaning": "num. 第三十",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 521,
+    "id": "primary-those",
+    "word": "those",
+    "meaning": "det.; pron. 那些",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 522,
+    "id": "primary-three",
+    "word": "three",
+    "meaning": "num. 三",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 523,
+    "id": "primary-turpan",
+    "word": "Turpan",
+    "meaning": "n. 吐鲁番",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 524,
+    "id": "primary-tv",
+    "word": "TV",
+    "meaning": "abbr. 电视；电视机",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 525,
+    "id": "primary-twentieth",
+    "word": "twentieth",
+    "meaning": "num. 第二十",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 526,
+    "id": "primary-twenty",
+    "word": "twenty",
+    "meaning": "num. 二十",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 527,
+    "id": "primary-twenty-first",
+    "word": "twenty-first",
+    "meaning": "num. 第二十一",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 528,
+    "id": "primary-twenty-third",
+    "word": "twenty-third",
+    "meaning": "num. 第二十三",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 529,
+    "id": "primary-two",
+    "word": "two",
+    "meaning": "num. 二；两个",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 530,
+    "id": "primary-uk",
+    "word": "UK",
+    "meaning": "abbr. 英国",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 531,
+    "id": "primary-unplug",
+    "word": "unplug",
+    "meaning": "v. 拔掉插头；断开电源",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 532,
+    "id": "primary-us",
+    "word": "us",
+    "meaning": "pron. 我们（宾格）",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 533,
+    "id": "primary-usa",
+    "word": "USA",
+    "meaning": "abbr. 美国",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 534,
+    "id": "primary-where",
+    "word": "where",
+    "meaning": "adv. 在哪里；到哪里",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 535,
+    "id": "primary-who",
+    "word": "who",
+    "meaning": "pron. 谁",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 536,
+    "id": "primary-work",
+    "word": "work",
+    "meaning": "v.; n. 工作；劳动；起作用",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 537,
+    "id": "primary-yours",
+    "word": "yours",
+    "meaning": "pron. 你的；你们的东西",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 538,
+    "id": "primary-yummy",
+    "word": "yummy",
+    "meaning": "adj. 好吃的；美味的",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 539,
+    "id": "primary-zoo",
+    "word": "zoo",
+    "meaning": "n. 动物园",
+    "category": "简单图标卡",
+    "reason": "SVG 主体仅一个表情符号或数字图标，加统一装饰背景，没有完整词义场景。",
+    "direction": "把图标改为完整场景插画；数字词展示可数物件，功能词用清楚的位置、动作或对比表达；不出现文字。"
+  },
+  {
+    "number": 540,
+    "id": "calendar",
+    "word": "calendar",
+    "meaning": "n. 日历；日程表；n. 历法",
+    "category": "词义表达偏弱",
+    "reason": "主要是收拾行李，没有日历主体。",
+    "direction": "出行者在墙上无字日历的方格中圈出一格，与打包行李相呼应。"
+  },
+  {
+    "number": 541,
+    "id": "hydrogen",
+    "word": "hydrogen",
+    "meaning": "n. 氢；氢气",
+    "category": "词义表达偏弱",
+    "reason": "原子模型与空瓶，难以特指氢，缺少具体实验情境。",
+    "direction": "科学实验中收集轻气体，使小气球升起，结合一个质子一个电子的模型；不得画成水分子。"
+  },
+  {
+    "number": 542,
+    "id": "merely",
+    "word": "merely",
+    "meaning": "adv. 仅仅；只不过",
+    "category": "词义表达偏弱",
+    "reason": "人物与天平构图简略，难以体现“仅仅、只不过”。",
+    "direction": "人物打开巨大的礼盒，里面只有一颗小糖，突出预期与实际的反差。"
+  },
+  {
+    "number": 543,
+    "id": "millimetre",
+    "word": "millimetre",
+    "meaning": "n. 毫米",
+    "category": "词义表达偏弱",
+    "reason": "只有铅笔尖和阴影，没有可感知的毫米尺度。",
+    "direction": "微距展示铅笔芯与尺上相邻的细刻线，以指尖作参照；不写字母和单位。"
+  },
+  {
+    "number": 544,
+    "id": "minimum",
+    "word": "minimum",
+    "meaning": "n. 最低限度；最小量；adj. 最低的；最小的",
+    "category": "词义表达偏弱",
+    "reason": "只有储罐和少量液体，缺少下限对比，难以理解“最小值”。",
+    "direction": "画一个容器组，突出仅剩最后一点水的容器，与半满、全满容器对比。"
+  },
+  {
+    "number": 545,
+    "id": "monthly",
+    "word": "monthly",
+    "meaning": "adj. 每月的；每月一次的；adv. 每月；每月一次；n. 月刊",
+    "category": "词义表达偏弱",
+    "reason": "圆盘分区与季节小物，难以明确表达“每月一次”。",
+    "direction": "用一年十二个相同时间格与重复存款行为展示每月一次的规律，不写文字。"
+  },
+  {
+    "number": 546,
+    "id": "pattern",
+    "word": "pattern",
+    "meaning": "n. 模式；规律；n. 图案；花纹",
+    "category": "词义表达偏弱",
+    "reason": "主要是牛顿摆，没有清楚突出模式或重复规律。",
+    "direction": "织布者展示红蓝交替的重复图案，旁边整齐摆放同规律的色块。"
+  },
+  {
+    "number": 547,
+    "id": "prose",
+    "word": "prose",
+    "meaning": "n. 散文；非韵文",
+    "category": "词义表达偏弱",
+    "reason": "人物弹竖琴容易让人联想到音乐，散文词义弱。",
+    "direction": "作家伏案写生活见闻，窗外日常生活与纸面画面呼应；纸上只有不可读短线。"
+  },
+  {
+    "number": 548,
+    "id": "quote",
+    "word": "quote",
+    "meaning": "v. 引用；引述；v. 报价；n. 引文；报价",
+    "category": "词义表达偏弱",
+    "reason": "人物与音波符号，无法明确体现“引用”。",
+    "direction": "演讲者指向先前人物说过的话的图像回忆，用两个相同的图像气泡表示重复引用，不出现文字。"
+  },
+  {
+    "number": 549,
+    "id": "slim",
+    "word": "slim",
+    "meaning": "adj. 苗条的；纤细的；adj. 微小的；渺茫的；v. 减肥；使缩减",
+    "category": "词义表达偏弱",
+    "reason": "主体是椅子，难以对应“苗条的、纤细的”。",
+    "direction": "穿合身衣服、体态修长的人在镜前试衣，自然健康，不用身材羞辱对比。"
+  },
+  {
+    "number": 550,
+    "id": "title",
+    "word": "title",
+    "meaning": "n. 标题；书名；名称；n. 头衔；职称；n. 冠军称号",
+    "category": "词义表达偏弱",
+    "reason": "书本加皇冠的符号拼贴，标题、称号均表达不明确。",
+    "direction": "优先表达“称号”：颁奖时为获胜者戴上桂冠，观众鼓掌，无文字。"
+  },
+  {
+    "number": 551,
+    "id": "weekly",
+    "word": "weekly",
+    "meaning": "adj. 每周的；每周一次的；adv. 每周一次地；n. 周刊；周报",
+    "category": "词义表达偏弱",
+    "reason": "只有采购场景，缺少每周重复的信息。",
+    "direction": "同一人每周同一天采购，用四组七格时间板与重复购物动作对应，无字母文字。"
+  }
+]

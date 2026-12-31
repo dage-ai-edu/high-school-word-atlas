@@ -2959,5 +2959,194 @@
     "status": "已生成并初检，待用户验收",
     "image": "../atlas/img/high-potentially.svg",
     "sha256": "7582ae7d151d36962a8df943a6c72f9f40f119ee654558857383a4e0d6921f40"
+  },
+  {
+    "number": 330,
+    "id": "high-pouch",
+    "word": "pouch",
+    "meaning": "n.育儿袋;小袋子;荷包",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-pouch.svg",
+    "sha256": "b9f333eaf8b5f3f296ac79c85f7c3a8b3520b46ca4567a9aaab020cf9c8b9c14"
+  },
+  {
+    "number": 331,
+    "id": "high-precise",
+    "word": "precise",
+    "meaning": "准确的；精确的",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-precise.svg",
+    "sha256": "b974ddf7b78fe357ffb501ed2bf8a95552d658eed34aec2d5247bfe5ed326c7d"
+  },
+  {
+    "number": 332,
+    "id": "high-presume",
+    "word": "presume",
+    "meaning": "假设；假定",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-presume.svg",
+    "sha256": "0f96a3e0b949af01174b5404033dde215cc79cb57596fb47dabc4548e3615e7d"
+  },
+  {
+    "number": 333,
+    "id": "high-princeton",
+    "word": "Princeton",
+    "meaning": "普林斯顿(美国城市)",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-princeton.svg",
+    "sha256": "8ccc460d06ace973e6c567b94fb62d5af543239bea7dc086b494f6c8e3f0713b"
+  },
+  {
+    "number": 334,
+    "id": "high-prohibition",
+    "word": "prohibition",
+    "meaning": "禁止；阻止；禁令",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-prohibition.svg",
+    "sha256": "cbd1e40bb3d21c5468b52cb47a8cc76c3d20b37d2405c38686f45dcf65e0f9e9"
+  },
+  {
+    "number": 335,
+    "id": "high-pudding",
+    "word": "pudding",
+    "meaning": "布丁；（餐末的）甜食",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-pudding.svg",
+    "sha256": "6617675a2c8a5131bf120b59ead36965fbfe096606ccedd5c11cfc578a201940"
+  },
+  {
+    "number": 336,
+    "id": "high-pursue",
+    "word": "pursue",
+    "meaning": "追求；致力于",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-pursue.svg",
+    "sha256": "e26e637861186dec16b3bb79809109d56beb819d65a02ee5b6fecf4d82751d0d"
+  },
+  {
+    "number": 337,
+    "id": "high-quit",
+    "word": "quit",
+    "meaning": "停止：戒掉；离开（工作职位、学校等",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-quit.svg",
+    "sha256": "c6b742f086924dd11dd348a53861c7292681f81a529bf68c6f450b604b76ccd5"
+  },
+  {
+    "number": 338,
+    "id": "high-racial",
+    "word": "racial",
+    "meaning": "种族的；人种的",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-racial.svg",
+    "sha256": "0d7b87154984b70a46092142c4f85e0974944ee73da21d1b79b4712147855952"
+  },
+  {
+    "number": 339,
+    "id": "high-raphael",
+    "word": "Raphael",
+    "meaning": "拉斐尔(意)",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-raphael.svg",
+    "sha256": "5987f84328b9e1962fbb767dc93043dd74b3d66e6afe932e36b3c0ff86f950df"
+  },
+  {
+    "number": 340,
+    "id": "high-reaction",
+    "word": "reaction",
+    "meaning": "n.反应;回血",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-reaction.svg",
+    "sha256": "695246c0c788b49b8d90020f145d70bee207720e3f67c3415783c5c3a8b0df4c"
+  },
+  {
+    "number": 341,
+    "id": "high-realism",
+    "word": "realism",
+    "meaning": "n.逼真;现实主义;务实作风",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-realism.svg",
+    "sha256": "707e165bc14775f40a71b255b79a423ea9b8cbc2decf171ef525287da096facd"
+  },
+  {
+    "number": 342,
+    "id": "high-realist",
+    "word": "realist",
+    "meaning": "现实主义艺术家（或作家等）；现实主义者",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-realist.svg",
+    "sha256": "83dca74831684d2bcbd0d45c1caf289efd0f86e883829afc34e54d55970854b3"
+  },
+  {
+    "number": 343,
+    "id": "high-reflect",
+    "word": "reflect",
+    "meaning": "显示：反映；反射",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-reflect.svg",
+    "sha256": "3874cd69f082912df9d5fe0e64aa001ffb92339975a4e95678416499b20f6824"
+  },
+  {
+    "number": 344,
+    "id": "high-reid",
+    "word": "Reid",
+    "meaning": "里德",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-reid.svg",
+    "sha256": "9edc6592ddb0cc8e74f92575d34eae348016ced317fd6879dc891d3b11f1e474"
+  },
+  {
+    "number": 345,
+    "id": "high-reindeer",
+    "word": "reindeer",
+    "meaning": "驯鹿",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-reindeer.svg",
+    "sha256": "02e67d75e4b16f6dd0d42397f42dfc7c656bf9eb33dbe2123a80a977c9685a2b"
+  },
+  {
+    "number": 346,
+    "id": "high-relativity",
+    "word": "relativity",
+    "meaning": "相对论；相对性",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-relativity.svg",
+    "sha256": "21a0476eaaebd13db3755db49182d5ad5a229a01b21139ee6a65310948c537c7"
+  },
+  {
+    "number": 347,
+    "id": "high-relic",
+    "word": "relic",
+    "meaning": "遗物；遗迹",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-relic.svg",
+    "sha256": "9207bd3284715dbef3fc36ac4fd8acf20e399933a7ddeb70469863c5be6d33ef"
+  },
+  {
+    "number": 348,
+    "id": "high-religious",
+    "word": "religious",
+    "meaning": "宗教的；笃信宗教的",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-religious.svg",
+    "sha256": "6671dfb75de39afbfce411f4829f063f7edd1b8a8b321f80578f873e3dafec65"
+  },
+  {
+    "number": 349,
+    "id": "high-rembrandt",
+    "word": "Rembrandt",
+    "meaning": "伦勃朗(荷兰)",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-rembrandt.svg",
+    "sha256": "c1f8cbb29dfb53e28c757ea3f61ec8f555e1fe49039d234e72733f853089cda5"
+  },
+  {
+    "number": 350,
+    "id": "high-renoir",
+    "word": "Renoir",
+    "meaning": "雷诺阿(法国印象派画家)",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-renoir.svg",
+    "sha256": "2654e5aac9fc7b72e4f228239ddc14c1bd019020c34d23086a14450f1637bf27"
   }
 ]

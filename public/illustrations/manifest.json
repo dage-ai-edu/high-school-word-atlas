@@ -2788,5 +2788,176 @@
     "status": "已生成并初检，待用户验收",
     "image": "../atlas/img/high-passive.svg",
     "sha256": "95ac7aa2c31f98bd8d18504fdcb56fabf976fbd6456eaabe55c44f905aeb5d5b"
+  },
+  {
+    "number": 311,
+    "id": "high-patience",
+    "word": "patience",
+    "meaning": "耐心；忍耐力；毅力",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-patience.svg",
+    "sha256": "96feaaa67c9c5a77ae91482139943dbbce60d358cbb1bc6905dbe5d2184f3a67"
+  },
+  {
+    "number": 312,
+    "id": "high-peculiarity",
+    "word": "peculiarity",
+    "meaning": "个性；特点；怪异的性质",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-peculiarity.svg",
+    "sha256": "b77b8b668bc48b4d339ed992308b07f0ceba785af5e4cb5fb35596e6d48f14b6"
+  },
+  {
+    "number": 313,
+    "id": "high-penicillin",
+    "word": "penicillin",
+    "meaning": "青霉素；盘尼西林",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-penicillin.svg",
+    "sha256": "3b0f364d16da18475be52fa40d3dbccb92e93d66c0fc2e2ad35bb56ab95d44ab"
+  },
+  {
+    "number": 314,
+    "id": "high-peppercorn",
+    "word": "peppercorn",
+    "meaning": "胡椒粒",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-peppercorn.svg",
+    "sha256": "38ebd4ae48a113ce725cef3e58f919e9eaa5c3b6e2f5827f46e9b4546dc23b44"
+  },
+  {
+    "number": 315,
+    "id": "high-perceive",
+    "word": "perceive",
+    "meaning": "察觉；看待；理解",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-perceive.svg",
+    "sha256": "de48ab71d17bbec40e48919ad2afe14eb3620d91d2e2479f293611d141b8fc01"
+  },
+  {
+    "number": 316,
+    "id": "high-perseverance",
+    "word": "perseverance",
+    "meaning": "毅力；韧性；不屈不挠的精神",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-perseverance.svg",
+    "sha256": "d1d99176584a7f8646fb22e607b35b1f688b80e8d1ba2b035f716da07bcc12d1"
+  },
+  {
+    "number": 317,
+    "id": "high-persevere",
+    "word": "persevere",
+    "meaning": "坚持；孜孜以求",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-persevere.svg",
+    "sha256": "bcf8eb97aedf17a39d7862dc79186ffe0ff042377f60010799af865bd90aaf15"
+  },
+  {
+    "number": 318,
+    "id": "high-personification",
+    "word": "personification",
+    "meaning": "拟人；人格化；化身",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-personification.svg",
+    "sha256": "f9af87e0667b8c694de1ed367f17c5138f3b6af18b5ac8c2a07b25b9a490eb7b"
+  },
+  {
+    "number": 319,
+    "id": "high-peru",
+    "word": "Peru",
+    "meaning": "秘鲁(国家名)",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-peru.svg",
+    "sha256": "87013cc61a67923a25f0a02dfff8af780a0b70cafb330819f36a1d954a62b07d"
+  },
+  {
+    "number": 320,
+    "id": "high-phenomenon",
+    "word": "phenomenon",
+    "meaning": "教材词汇",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-phenomenon.svg",
+    "sha256": "81ba9a26cce69d3d34cb30fcead18b3c8b84b618c09489cec2e009c6faee9b08"
+  },
+  {
+    "number": 321,
+    "id": "high-photoelectric",
+    "word": "photoelectric",
+    "meaning": "光电的",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-photoelectric.svg",
+    "sha256": "d8fc25baac7810a45dd2f2b3e878406ee3c3a6cf7b3ad890bb3e34429d5d3d9f"
+  },
+  {
+    "number": 322,
+    "id": "high-photographer",
+    "word": "photographer",
+    "meaning": "摄影师；拍照者",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-photographer.svg",
+    "sha256": "d06f2cc9611a68a6e504f9c6c8e51e8894862b1ce7d5509b8d2316afd5195fa4"
+  },
+  {
+    "number": 323,
+    "id": "high-physiology",
+    "word": "physiology",
+    "meaning": "生理学；生理机能",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-physiology.svg",
+    "sha256": "fedcd83971cd8f2f8b335868226733210ceed13c6ecbadc5e67ce1c37a4d2121"
+  },
+  {
+    "number": 324,
+    "id": "high-picasso",
+    "word": "Picasso",
+    "meaning": "毕加索(西班牙)",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-picasso.svg",
+    "sha256": "2d4467a4dd4ca6be931a695134d4cc520ddde93ccae1ecba68b3c41f0d59565b"
+  },
+  {
+    "number": 325,
+    "id": "high-pollinate",
+    "word": "pollinate",
+    "meaning": "授粉；传粉",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-pollinate.svg",
+    "sha256": "5ebd424144a311d4053678abecdce38d0f384b065c56259f635049b0715a7b62"
+  },
+  {
+    "number": 326,
+    "id": "high-pose",
+    "word": "pose",
+    "meaning": "故作姿态；（为画像、拍照等摆的）姿势；摆好姿势版；造成（威胁、问题等",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-pose.svg",
+    "sha256": "600e1db1af2915e385ccd4ffbf7802e7606fba8482bd34857ff155bdeb35fbff"
+  },
+  {
+    "number": 327,
+    "id": "high-possession",
+    "word": "possession",
+    "meaning": "个人财产；拥有；控制",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-possession.svg",
+    "sha256": "fd9060d0781e3beb6c9b38822f5dc7bc0323f8eb311985128ea191a4f20c0687"
+  },
+  {
+    "number": 328,
+    "id": "high-potential",
+    "word": "potential",
+    "meaning": "可能的；潜在的；潜力；可能性(；编；潜在地；可能地",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-potential.svg",
+    "sha256": "daf039f9a74c8347ab5b38b6cd88418b28c154b5f6cef8f4f57e6a0b324a80da"
+  },
+  {
+    "number": 329,
+    "id": "high-potentially",
+    "word": "potentially",
+    "meaning": "ad.潜在地;可能地",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-potentially.svg",
+    "sha256": "7582ae7d151d36962a8df943a6c72f9f40f119ee654558857383a4e0d6921f40"
   }
 ]

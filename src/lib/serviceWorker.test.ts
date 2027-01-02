@@ -52,25 +52,25 @@ function worker(fetcher: (request: { url: string }) => Promise<Response>) {
 
 test("word entry chunks refresh even when an older chunk is cached", async () => {
   const sw = worker(async () => new Response('[{"id":"new-word"}]'));
-  sw.data.set(prefix + "v4-illustrations-350-shell", new Map([[scope + "atlas/entries/0.json", new Response('[{"id":"old-word"}]')]]));
+  sw.data.set(prefix + "v4-illustrations-370-shell", new Map([[scope + "atlas/entries/0.json", new Response('[{"id":"old-word"}]')]]));
   assert.equal(await (await sw.request("atlas/entries/0.json")).text(), '[{"id":"new-word"}]');
 });
 
 test("offline entry failures never fall back to HTML", async () => {
   const sw = worker(async () => { throw new Error("offline"); });
-  sw.data.set(prefix + "v4-illustrations-350-shell", new Map([[scope, new Response("<html>App shell</html>")]]));
+  sw.data.set(prefix + "v4-illustrations-370-shell", new Map([[scope, new Response("<html>App shell</html>")]]));
   assert.equal((await sw.request("atlas/entries/0.json")).type, "error");
-  sw.data.get(prefix + "v4-illustrations-350-shell")!.set(scope + "atlas/entries/0.json", new Response("[]"));
+  sw.data.get(prefix + "v4-illustrations-370-shell")!.set(scope + "atlas/entries/0.json", new Response("[]"));
   assert.equal(await (await sw.request("atlas/entries/0.json")).text(), "[]");
 });
 
 test("cache cleanup preserves the junior edition and legacy shared caches", async () => {
   const sw = worker(async () => new Response());
-  for (const key of [prefix + "v2-media", prefix + "v1-shell", prefix + "v4-illustrations-350-shell", "word-atlas:/junior-word-atlas/:v1-shell", "atlas-v1-shell"]) sw.data.set(key, new Map());
+  for (const key of [prefix + "v2-media", prefix + "v1-shell", prefix + "v4-illustrations-370-shell", "word-atlas:/junior-word-atlas/:v1-shell", "atlas-v1-shell"]) sw.data.set(key, new Map());
   await sw.activate();
   assert.equal(sw.data.has(prefix + "v2-media"), false);
   assert.equal(sw.data.has(prefix + "v1-shell"), false);
-  assert.equal(sw.data.has(prefix + "v4-illustrations-350-shell"), true);
+  assert.equal(sw.data.has(prefix + "v4-illustrations-370-shell"), true);
   assert.equal(sw.data.has("word-atlas:/junior-word-atlas/:v1-shell"), true);
   assert.equal(sw.data.has("atlas-v1-shell"), true);
 });

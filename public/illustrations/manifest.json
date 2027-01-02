@@ -3328,5 +3328,95 @@
     "status": "已生成并初检，待用户验收",
     "image": "../atlas/img/high-scenario.svg",
     "sha256": "f065344bf7e47620af1b107b76eaba57abe912d154098f7e7eadb3638c44149b"
+  },
+  {
+    "number": 371,
+    "id": "high-sculptor",
+    "word": "sculptor",
+    "meaning": "雕刻家；雕塑家",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-sculptor.svg",
+    "sha256": "2a2d414dc8a622af4a9673a59b422482e2663379994995f3c22a7703438e705d"
+  },
+  {
+    "number": 372,
+    "id": "high-seize",
+    "word": "seize",
+    "meaning": "抓住；夺取；控制",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-seize.svg",
+    "sha256": "dd779f0f9083e344fb86822d91bfce17d1608a984a30c36081e3f6f6170d8e64"
+  },
+  {
+    "number": 373,
+    "id": "high-sensor",
+    "word": "sensor",
+    "meaning": "传感器；敏感元件(；出发；启程；（怀着目标）开始工作",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-sensor.svg",
+    "sha256": "4e55bfaf93fa7304ed9f7086156f92f38cc1f0d3f7072c472028f62545f58b74"
+  },
+  {
+    "number": 374,
+    "id": "high-sensory",
+    "word": "sensory",
+    "meaning": "感觉的；感官的；安装好（沒备或机器",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-sensory.svg",
+    "sha256": "8eabdde395241bb25ab3982d50827cc0eb6be16089948d9a98b408eceba23aec"
+  },
+  {
+    "number": 375,
+    "id": "high-seoul",
+    "word": "Seoul",
+    "meaning": "首尔(韩国首都)",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-seoul.svg",
+    "sha256": "48fd07affb7e27c351fc651b7c885a815f8ccc1982d193138f745d6d0eb30990"
+  },
+  {
+    "number": 376,
+    "id": "high-settle",
+    "word": "settle",
+    "meaning": "vt.&vi.定居;结束(争论)",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-settle.svg",
+    "sha256": "92dea1be2ccd5fc38123e3ed4a99c252919c5fd2de279c08cd436f64353de016"
+  },
+  {
+    "number": 377,
+    "id": "high-shakespeare",
+    "word": "Shakespeare",
+    "meaning": "莎士比亚(英)",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-shakespeare.svg",
+    "sha256": "f868dbda7a97643cd7a1d6358b95c5c7d281be7e390c0187cb3ce7521bcd0ed7"
+  },
+  {
+    "number": 378,
+    "id": "high-siberian",
+    "word": "Siberian",
+    "meaning": "a.&n.西伯利亚(人)(的)",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-siberian.svg",
+    "sha256": "47071a0f49bf36d7b2c8f2c66f340744660ecc9b4c4d8ed965568dad8a9aa745"
+  },
+  {
+    "number": 379,
+    "id": "high-simile",
+    "word": "simile",
+    "meaning": "n.明喻",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-simile.svg",
+    "sha256": "c2e0065b0657ab75f3bc13eb910f4334b28732a78352ab3964afed1149066838"
+  },
+  {
+    "number": 380,
+    "id": "high-slump",
+    "word": "slump",
+    "meaning": "vi.垂头弯腰地走(或坐等)",
+    "status": "已生成并初检，待用户验收",
+    "image": "../atlas/img/high-slump.svg",
+    "sha256": "1a58e3fa8b48f1d281c794bbfd44fd25a999a37ef335f1e6329e7f24602de5ec"
   }
 ]
